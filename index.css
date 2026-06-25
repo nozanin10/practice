@@ -8,6 +8,7 @@
     padding: 20px;
     background-color: rgba(128, 128, 128, 0.212);
     box-shadow: 0,0,0,black;
+    width: 100%;
     
   
 
@@ -190,16 +191,16 @@ button{
 }
 .hard {
       position: relative;
-      width: 100%;
+      width: 90%;
     
-      height: 600px;    
-      margin: 20px;
-      border-radius: 12px; 
+      
+    
+  
     }
 
    
     .hard  img {
-      width: 100%;
+     
       height: 600px;
       
     
@@ -235,10 +236,10 @@ button{
     .hard1 p {
      
       line-height: 1.6;
-      max-width: 750px;
+      
       color: #cfdadc;
       margin-bottom: 40px;
-      font-weight: 300;
+     
     }
 .hard1 img {
       width: 100px;
@@ -247,7 +248,54 @@ button{
      
     }
 
+    .cont123{
+        background-color: #2C353E;
+        width: 100%;
+        height: 500px;
+        row-gap: 20px;
+        line-height:35px;
+       display: flex;
+        justify-content: center;
+        gap: 100px;
+        padding-top: 100px;
+       
+    }
+    .cont1{
+        color: white;
+        
+        
+
+    }
    
+    span{
+        font-size: 40px;
+        color: white;
+    }
+    .o{
+        background-color:transparent;
+        border: 2px solid grey;
+        color: white;
+    }
+    .cont1 h1{
+        padding-bottom: 20px;
+
+    }
+    .f{
+        display: flex;
+        color: white;
+        gap: 30px;
+        margin-top: -150px;
+        margin-left: 250px;
+    }
+   .k{
+        padding-left: 300px;
+   }
+   .g{
+    color: white;
+    padding-left: 250px;
+    line-height: 50px;
+   }
+ 
     
 
       
