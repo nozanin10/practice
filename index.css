@@ -1,0 +1,200 @@
+*{
+    margin: 0;
+    font-family: sans-serif;
+}
+.heroheader{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    background-color: rgba(128, 128, 128, 0.212);
+    box-shadow: 0,0,0,black;
+    
+  
+
+}
+.header{
+
+
+}
+.header1{
+    display: flex;
+    font-size: 20px;
+    
+    gap: 40px;
+    
+
+}
+.b{
+    background-color: #35AFBF;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    
+}
+
+.a{
+    color: #35AFBF;
+    
+   
+}
+.images{
+    margin-left: 210px;
+    display: flex;
+    position: absolute;
+}
+.img1{
+    width: 390px;
+    height: 330px;
+
+}
+.img2{
+    width: 635px;
+    height: 400px;
+}
+.container{
+   display: flex;
+   margin-top: 200px;
+  
+
+   
+}
+span{
+    color: #35AFBF;
+}
+.cont{
+    width: 400px;
+    height: 300px;
+    font-size: 20px;
+    row-gap: 30px;
+    margin-left: 100px;
+}
+.cont p{
+    margin-top: 20px;
+
+}
+button{
+    height: 40px;
+    width: 150px;
+    font-size: 20px;
+  margin-top: 10px;
+    border-radius: 10px;
+    border: none;
+
+}
+.img1 img{
+    
+    height: 300px;
+    width: 350px;
+}
+.img2{
+    
+    margin-top: -110px;
+    margin-left: -550px;
+}
+.img3{
+    position: absolute;
+    margin-top: -115px;
+}
+.images{
+    display: flex;
+    margin-left: 900px;
+
+}
+.img6{
+    position: absolute;
+    margin-top: -10px;
+    margin-left: 360px;
+}
+.img5{
+    position: absolute;
+    margin-top: 240px;
+    margin-left: -60px;
+
+}
+.img4{
+    position: absolute;
+    margin-top: 230px;
+    margin-left: 330px;
+}
+
+
+.card1{
+    text-align: center;
+    width: 600px;
+    margin-left: 32%;
+    row-gap: 20px;
+    margin-top: 100px;
+   
+}
+.card1 p{
+    margin-top:20px ;
+    font-size: 20px;
+}
+.card1 h1{
+    font-size: 35px;
+
+}
+
+
+
+
+
+
+
+
+.card2{
+    width: 250px;
+    height: 260px;
+    background-color: #35afbf50;
+    border-radius: 10px;
+    text-align: center;
+    padding: 20px;
+    align-items: center;
+    padding-top: 30px;
+    
+    
+}
+.card2 h1{
+    margin-top: 20px;
+    padding-bottom: 16px;
+    font-size: 25px;
+}
+.card2 p{
+    color: grey;
+}
+.card3{
+    width: 243px;
+    height: 265px;
+   
+    
+    text-align: center;
+    padding: 20px;
+    align-items: center;
+    padding-top: 30px;
+    
+    
+}
+.card3 h1{
+    margin-top: 20px;
+    padding-bottom: 16px;
+    font-size: 25px;
+}
+.card3 p{
+    color: grey;
+}
+.font{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 50px;
+}
+
+
+
+
+
+
+
+   
+
+
