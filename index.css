@@ -2,17 +2,23 @@
     margin: 0;
     font-family: sans-serif;
 }
-.heroheader{
+
+.heroheader {
     display: flex;
     justify-content: space-around;
     padding: 20px;
     background-color: rgba(128, 128, 128, 0.212);
-    box-shadow: 0,0,0,black;
-    width: 100%;
-    
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+
   
 
-}
+
 .header{
 
 
@@ -60,7 +66,7 @@
    
 }
 span{
-    color: #35AFBF;
+    color:#35AFBF;
 }
 .cont{
     width: 400px;
@@ -267,7 +273,7 @@ button{
 
     }
    
-    span{
+    .r{
         font-size: 40px;
         color: white;
     }
